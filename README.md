@@ -1,0 +1,1 @@
+# Web-para-configurar-IP-est-tica-o-DHCP
